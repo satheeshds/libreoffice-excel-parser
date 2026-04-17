@@ -1,5 +1,7 @@
 DATA_DIR ?=
 
+.PHONY: image run 
+
 image:
 	@docker build --build-arg COMMIT_SHA=$(shell git rev-parse --short HEAD) -t libreoffice-parser .
 
