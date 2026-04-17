@@ -31,7 +31,6 @@ LABEL watchlog.monitor="true"
 LABEL watchlog.service="libreoffice-parser"
 
 # Ensure entrypoint is executable
-COPY entrypoint.sh .
 RUN chmod +x entrypoint.sh
 
 EXPOSE 8000
