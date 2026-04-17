@@ -1,7 +1,7 @@
 DATA_DIR ?=
 
 image:
-	@docker build --build-arg COMMIT_SHA=$(git rev-parse --short HEAD) -t libreoffice-parser .
+	@docker build --build-arg COMMIT_SHA=$(shell git rev-parse --short HEAD) -t libreoffice-parser .
 
 run:
 	@if [ -z "$(DATA_DIR)" ]; then \
